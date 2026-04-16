@@ -1,0 +1,21 @@
+subreddits:
+  - name: webdev
+    keywords: [next.js, nextjs, typescript, react, performance, api, node]
+    min_score: 5
+    max_age_hours: 6
+  - name: reactnative
+    keywords: [expo, firebase, react native, typescript, zustand, revenuecat]
+    min_score: 5
+    max_age_hours: 6
+  - name: nextjs
+    keywords: [app router, server components, deployment, performance, typescript]
+    min_score: 5
+    max_age_hours: 6
+  - name: ClaudeAI
+    keywords: [claude code, api, agents, automation, workflow, mcp]
+    min_score: 3
+    max_age_hours: 6
+  - name: reactjs
+    keywords: [hooks, performance, typescript, state management, server]
+    min_score: 5
+    max_age_hours: 6

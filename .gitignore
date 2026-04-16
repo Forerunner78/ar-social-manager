@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Runtime data
+data/seen_posts.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
